@@ -1,0 +1,32 @@
+.not-found-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.not-found-image {
+  width: 350px;
+  max-width: 90%;
+}
+
+.not-found-container h1 {
+  color: #334155;
+}
+
+.not-found-container p {
+  color: #64748b;
+}
+
+.not-found-container button {
+  border: none;
+  background-color: #0284c7;
+  color: white;
+  padding: 11px 22px;
+  border-radius: 5px;
+  font-weight: 600;
+}

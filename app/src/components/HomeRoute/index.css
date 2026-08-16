@@ -1,0 +1,82 @@
+.home-page-container {
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.home-banner-section {
+  min-height: 330px;
+  background-color: #e0f2fe;
+  display: flex;
+  align-items: center;
+}
+
+.home-banner-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.home-banner-content h1 {
+  color: #0f172a;
+  font-size: 42px;
+  max-width: 600px;
+  margin-bottom: 15px;
+}
+
+.home-banner-content p {
+  color: #475569;
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.find-books-button {
+  margin-top: 15px;
+  background-color: #0284c7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 25px;
+  font-weight: 700;
+}
+
+.top-rated-section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.section-heading-container h2 {
+  color: #334155;
+}
+
+.top-rated-books-list {
+  display: flex;
+  overflow-x: auto;
+  padding: 20px 0 30px;
+}
+
+.loader-container {
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0f172a;
+}
+
+@media screen and (max-width: 767px) {
+  .home-banner-section {
+    min-height: 300px;
+  }
+
+  .home-banner-content h1 {
+    font-size: 30px;
+  }
+
+  .home-banner-content p {
+    font-size: 14px;
+  }
+
+  .top-rated-section {
+    width: 92%;
+  }
+}

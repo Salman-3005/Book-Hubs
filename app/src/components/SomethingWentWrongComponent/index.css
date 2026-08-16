@@ -1,0 +1,33 @@
+.failure-container {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.failure-image {
+  width: 280px;
+  max-width: 90%;
+}
+
+.failure-container h2 {
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+.failure-container p {
+  color: #64748b;
+  max-width: 450px;
+}
+
+.failure-container button {
+  border: none;
+  border-radius: 5px;
+  background-color: #0284c7;
+  color: white;
+  padding: 10px 20px;
+  font-weight: 600;
+}
