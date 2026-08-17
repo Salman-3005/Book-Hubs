@@ -1,0 +1,29 @@
+.footer-container {
+  background-color: #f8fafc;
+  padding: 40px 20px;
+  text-align: center;
+  color: #475569;
+}
+
+.footer-container h2 {
+  color: #1e293b;
+  font-size: 20px;
+}
+
+.social-icons-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.social-icons-container button {
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-size: 22px;
+}
+
+.footer-container p {
+  font-size: 14px;
+}
