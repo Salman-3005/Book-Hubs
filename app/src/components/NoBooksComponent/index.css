@@ -1,0 +1,22 @@
+.no-books-container {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.no-books-image {
+  width: 280px;
+  max-width: 90%;
+}
+
+.no-books-container h2 {
+  color: #334155;
+}
+
+.no-books-container p {
+  color: #64748b;
+}
